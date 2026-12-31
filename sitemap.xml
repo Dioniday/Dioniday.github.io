@@ -1,18 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://dioniday.dev/</loc>
-    <lastmod>2026-10-13</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dioniday.dev/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dioniday.dev/en/"/>
-  </url>
-  <url>
-    <loc>https://dioniday.dev/en/</loc>
-    <lastmod>2026-10-13</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://dioniday.dev/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dioniday.dev/en/"/>
-  </url>
-  <url>
     <loc>https://dioniday.dev/dioniday_site_card/</loc>
     <lastmod>2026-10-13</lastmod>
   </url>
@@ -35,5 +23,53 @@
   <url>
     <loc>https://dioniday.dev/doportal/case/</loc>
     <lastmod>2026-11-09</lastmod>
+  </url>
+  <url>
+    <loc>https://dioniday.dev/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dioniday.dev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dioniday.dev/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dioniday.dev/"/>
+  </url>
+  <url>
+    <loc>https://dioniday.dev/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dioniday.dev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dioniday.dev/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dioniday.dev/"/>
+  </url>
+  <url>
+    <loc>https://dioniday.dev/dev/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dioniday.dev/dev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dioniday.dev/en/dev/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dioniday.dev/dev/"/>
+  </url>
+  <url>
+    <loc>https://dioniday.dev/en/dev/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dioniday.dev/dev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dioniday.dev/en/dev/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dioniday.dev/dev/"/>
+  </url>
+  <url>
+    <loc>https://dioniday.dev/cad/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dioniday.dev/cad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dioniday.dev/en/cad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dioniday.dev/cad/"/>
+  </url>
+  <url>
+    <loc>https://dioniday.dev/en/cad/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dioniday.dev/cad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dioniday.dev/en/cad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dioniday.dev/cad/"/>
+  </url>
+  <url>
+    <loc>https://dioniday.dev/motion/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dioniday.dev/motion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dioniday.dev/en/motion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dioniday.dev/motion/"/>
+  </url>
+  <url>
+    <loc>https://dioniday.dev/en/motion/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://dioniday.dev/motion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dioniday.dev/en/motion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dioniday.dev/motion/"/>
   </url>
 </urlset>

@@ -19,15 +19,17 @@
 
 ---
 
-## 🛠 Сайт dioniday.dev
+## Сайт dioniday.dev
 
-Статический сайт на GitHub Pages: резюме (`/`, `/en/`) и страница со ссылками (`/dioniday_site_card/`).
+Главная и профили /dev/, /cad/ и /motion/ имеют зеркальные страницы в /en/.
+Статические файлы готовы к публикации в корне GitHub Pages. Для просмотра запустите из корня проекта `python3 -m http.server 8080 --bind 127.0.0.1` и откройте http://127.0.0.1:8080/.
 
-- Стили — Tailwind CSS, собранный в `assets/css/site.css` (исходник: `assets/css/tailwind.input.css`).
-- PDF резюме — `assets/resume/Gazutdinov-resume-{ru,en}.pdf`, генерируются из страниц `scripts/build-pdf.js`.
-- После правок HTML GitHub Action **Build CSS and PDF** сам пересобирает стили и PDF.
-  Локально: `npm ci && npm run build:css && npx playwright install chromium && npm run build:pdf`.
-- Иконки — SVG-спрайт `assets/icons.svg` (Font Awesome Free, CC BY 4.0), шрифт Montserrat лежит в `assets/fonts/`.
-- Картинки и видео работ — `assets/img/works/` и `assets/video/` (включая шоурил `showreel.mp4` и фоновую петлю `showreel-loop.mp4`).
-- Кейсы: `/doportal/case/` (DoПортал; коммерческое предложение — `/doportal/`) и `/helpdesk/` (IT Help Desk).
-- Живое демо Help Desk — `/helpdesk/demo/`: настоящий фронтенд приложения, а `demo-api.js` подменяет сервер на вымышленные данные в браузере.
+### Редактирование
+
+1. Измените тексты страниц и данные резюме в `scripts/portfolio.py`. Скрипт генерирует восемь index.html. Прямые правки этих страниц заменятся при сборке.
+2. Для сборки нужны Python 3.10+, ReportLab 4.4.10 и DejaVu Sans. Установите ReportLab командой `python3 -m pip install reportlab==4.4.10`. Вне Linux укажите в DEJAVU_DIR каталог с DejaVuSans.ttf и DejaVuSans-Bold.ttf.
+3. Запустите `npm run build:portfolio` и `npm run build:pdf`. Стили страниц находятся в assets/css/portfolio.css, поведение — в js/portfolio.js.
+4. Для исходных страниц кейсов и страницы ссылок используйте `npm ci` и `npm run build:css`. Проверьте генерацию командой `python3 scripts/check-portfolio.py`.
+5. Ветка main автоматически пересобирает страницы, Tailwind и PDF при изменениях. До публикации проверьте мобильное меню, фильтры, видео, резюме и переходы между языками.
+
+Проекты Help Desk и DoПортал открываются на русском. Материалы в /helpdesk/demo/ используют локальные демонстрационные данные. Общие настройки темы сохранены. Существующие адреса, CNAME и служебные файлы остаются в корне репозитория.

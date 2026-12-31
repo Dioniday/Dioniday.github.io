@@ -2940,3 +2940,35 @@ body.light-theme .theme-toggle-btn:hover {
   color: #ffffff;
   transform: translateY(-50%) scale(1.1);
 }
+
+/* The embedded demo must leave room for the role picker on small screens. */
+@media (max-width: 1040px) {
+  body .demo-ribbon {position:static;font-size:12px;line-height:1.4;text-align:center}
+  .app-container,.app-shell-body,.app-sidebar,.app-main-content {width:100%;height:auto;min-width:0;overflow:visible}
+  .app-shell-body {flex-direction:column}
+  .app-header {flex-wrap:wrap;height:auto;padding:12px;gap:8px;position:relative}
+  .dev-simulator-bar {order:3;width:100%;flex-wrap:wrap;gap:6px;border-radius:12px;padding:8px}
+  .user-select-dropdown {flex:1;min-width:0;max-width:100%;min-height:38px}
+  .app-sidebar {padding:8px 12px;border:0}
+  .sidebar-nav {flex-direction:row;overflow:auto;gap:4px}
+  .sidebar-nav .nav-item {width:auto;flex:none;white-space:nowrap;padding:10px}
+  .app-sidebar {display:contents}
+  .sidebar-nav {margin:8px 12px}
+  .sidebar-footer {order:2;padding:12px}
+  .app-main-content {padding:16px 12px 30px}
+  .content-section,.employee-grids,.employee-tickets-card,.section-header-block,.filter-group {min-width:0}
+  .employee-grids {grid-template-columns:minmax(0,1fr)}
+  .employee-tickets-card {min-height:0;padding:15px}
+  .section-title-row,.search-box-row,.tab-headers {flex-wrap:wrap;gap:12px}
+  .filters-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .section-header-block h1 {font-size:23px}
+  .glass-card {max-width:100%;overflow-x:auto}
+}
+@media(max-width:600px){
+  .simulator-label,.header-left .btn-return-portal {display:none}
+  .user-select-dropdown {flex-basis:100%}
+  .emp-ticket-item {gap:12px;flex-direction:column;align-items:start}
+  .emp-ticket-item-left {max-width:100%}
+  .emp-ticket-meta {flex-wrap:wrap}
+  .filters-grid {grid-template-columns:1fr}
+}

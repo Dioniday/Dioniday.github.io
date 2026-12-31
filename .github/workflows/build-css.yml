@@ -12,7 +12,8 @@ on:
       - 'assets/img/**'
       - 'tailwind.config.js'
       - 'package.json'
-      - 'scripts/build-pdf.js'
+      - 'scripts/*.py'
+      - 'assets/css/portfolio.css'
   workflow_dispatch:
 
 permissions:
@@ -28,16 +29,22 @@ jobs:
           node-version: 20
       - run: npm ci --no-audit --no-fund
       - run: npm run build:css
-      - run: npx playwright install --with-deps chromium
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install reportlab==4.4.10
+      - run: test -e /usr/share/fonts/truetype/dejavu/DejaVuSans.ttf || sudo apt-get install -y fonts-dejavu-core
+      - run: npm run build:portfolio
       - run: npm run build:pdf
+      - run: python3 scripts/check-portfolio.py
       - name: Commit rebuilt files
         run: |
-          if git diff --quiet -- assets/css/site.css assets/resume; then
+          if git diff --quiet -- assets/css/site.css assets/resume index.html en dev cad motion; then
             echo "Nothing to commit"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/css/site.css assets/resume
+          git add assets/css/site.css assets/resume index.html en dev cad motion
           git commit -m "Rebuild site.css and resume PDFs"
           git push

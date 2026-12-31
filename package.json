@@ -5,7 +5,8 @@
   "scripts": {
     "build:css": "tailwindcss -i assets/css/tailwind.input.css -o assets/css/site.css --minify",
     "watch:css": "tailwindcss -i assets/css/tailwind.input.css -o assets/css/site.css --watch",
-    "build:pdf": "node scripts/build-pdf.js"
+    "build:pdf": "python3 scripts/resumes.py",
+    "build:portfolio": "python3 scripts/portfolio.py"
   },
   "devDependencies": {
     "tailwindcss": "3.4.17",

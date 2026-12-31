@@ -1,12 +1,3 @@
-// Remember the language the visitor picked (read by /js/lang.js on the next visit).
-document.querySelectorAll('[data-lang]').forEach(function (link) {
-  link.addEventListener('click', function () {
-    try {
-      localStorage.setItem('site_lang', link.dataset.lang);
-    } catch (_) {}
-  });
-});
-
 // Light/dark toggle: flips whatever is showing now (saved choice or system) and remembers it.
 document.querySelectorAll('[data-theme-toggle]').forEach(function (button) {
   button.addEventListener('click', function () {
